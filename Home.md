@@ -3,6 +3,7 @@
 ### Use Cases
 * http://opencreds.org/specs/source/use-cases/
 * https://github.com/opencreds/website/tree/master/specs/source/use-cases
+* https://docs.google.com/document/d/1f2U97L5vrFHOActRFVSRDg3koTeA6_Oy3SCGmkimziM
 
 ### Identity Credentials
 * http://opencreds.org/specs/source/identity-credentials/
