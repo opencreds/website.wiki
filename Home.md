@@ -15,7 +15,9 @@
 * https://github.com/opencreds/website/tree/master/specs/source/roadmap
 
 ### The Credentials Vocabulary
-* https://docs.google.com/document/d/1xQrBwK5tiggSWMXh7ByZ4acEjtMaIMgqyQey67fh5TQ
+* http://specification.openbadges.org/credentials/
+    * Contribute to [this repo](https://github.com/openbadges/openbadges-specification/blob/gh-pages/credentials/index.html).
+    * Current context draft: http://specification.openbadges.org/credentials/context.json
 
 ### Credentials Working Group Charter
 * https://docs.google.com/document/d/1xfdzFahQpaQKGL4aOvePlIdsJO6Q5OJkPgSIxtUx9Vc
